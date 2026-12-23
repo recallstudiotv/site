@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page introuvable · RECALLSTUDIOTV</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2B3035">
+<link rel="icon" href="/favicon-recallstudiotv.svg" type="image/svg+xml">
+<link rel="preload" href="/Saira-Droite-latin.woff2" as="font" type="font/woff2" crossorigin>
+<!-- 23/12, fondateur : « prépare également celle 404 ». Page servie pour toute adresse qui n existe pas (GitHub Pages et Cloudflare Pages lisent 404.html
+     à la racine) : liens et fichiers en adresses depuis la racine (/…), pour qu elle s affiche aussi sous /une/adresse/profonde.
+     Même habillage que la page d attente. Le 0 de 404 est le O de la marque : anneau et point REC au rubis du logo. -->
+<style>
+  @font-face { font-family: Saira; src: url("/Saira-Droite-latin.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+  :root {
+    --fond: #2B3035; --fond-clair: #343A40; --fond-sombre: #212529;
+    --encre: #F2F2F2; --doux: #DEDEDE; --coquille: #F7F3EA;
+    --repere: #F0161E; --rubis: #C8102E; --rubis-fonce: #A00D25; --rubis-haut: #E0213F; --halo: #F0161E40; --ombre: #00000080;
+    --reflet-bouton: #FFFFFF40; --creux-bouton: #00000059;
+    --trame: #FFFFFF10;
+    --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23g)'/%3E%3C/svg%3E");
+    --cadre: clamp(14px, 2.6vw, 28px);
+    --coin: clamp(22px, 2.4vw, 30px);
+  }
+  * { box-sizing: border-box; }
+  html { height: 100%; }
+  body { margin: 0; min-height: 100vh; min-height: 100svh; display: grid; place-items: center; color: var(--encre);
+    background: radial-gradient(1100px 700px at 50% 40%, var(--fond-clair) 0%, var(--fond) 55%, var(--fond-sombre) 100%) fixed;
+    font: 17px/1.5 Saira, "Segoe UI", Arial, sans-serif; }
+  body::after { content: ""; position: fixed; inset: 0; z-index: 5; pointer-events: none; opacity: .18; mix-blend-mode: overlay;
+    background: var(--grain), repeating-linear-gradient(0deg, var(--trame) 0 1px, transparent 1px 3px); }
+  .viseur { position: fixed; inset: var(--cadre); pointer-events: none;
+    background: linear-gradient(var(--repere), var(--repere)) 0 0 / var(--coin) 2px no-repeat, linear-gradient(var(--repere), var(--repere)) 0 0 / 2px var(--coin) no-repeat,
+      linear-gradient(var(--repere), var(--repere)) 100% 0 / var(--coin) 2px no-repeat, linear-gradient(var(--repere), var(--repere)) 100% 0 / 2px var(--coin) no-repeat,
+      linear-gradient(var(--repere), var(--repere)) 0 100% / var(--coin) 2px no-repeat, linear-gradient(var(--repere), var(--repere)) 0 100% / 2px var(--coin) no-repeat,
+      linear-gradient(var(--repere), var(--repere)) 100% 100% / var(--coin) 2px no-repeat, linear-gradient(var(--repere), var(--repere)) 100% 100% / 2px var(--coin) no-repeat; }
+  main { display: grid; justify-items: center; padding: 64px 28px; text-align: center; }
+  .logo img { width: min(82vw, 420px); height: auto; display: block; }   /* logo 2 lignes (fondateur : « utilise bloc logo 2 lignes ») */
+  /* 404 : le 0 est le O de la marque (anneau à l épaisseur du chiffre, point REC rouge) */
+  .code { display: flex; align-items: center; gap: .06em; margin: clamp(30px, 5vw, 48px) 0 0; font-size: clamp(96px, 17vw, 176px); font-weight: 483; line-height: 1; letter-spacing: 0; }
+  /* graisse 483 : le fût du 4 a l épaisseur de l anneau du O (15 % de sa hauteur), mesuré sur la police (fondateur : « épaisseur des 4 comme le O ») */
+  .code svg { height: .73em; width: auto; display: block; }
+  .code .anneau { fill: none; stroke: var(--encre); }
+  .code .rec { fill: var(--rubis); }   /* le rubis du point REC du logo (#C8102E) */
+  h1 { margin: clamp(18px, 3vw, 28px) 0 0; padding-left: .2em; font-size: clamp(18px, 2vw, 22px); font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
+  .texte { margin: 10px 0 0; max-width: 38ch; text-wrap: balance; color: var(--doux); }
+  .bouton { display: inline-flex; align-items: center; justify-content: center; height: 46px; margin-top: 30px; padding: 0 22px; border-radius: 4px;
+    font: 700 15px/1 Saira, sans-serif; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; color: var(--coquille);
+    background: linear-gradient(180deg, var(--rubis-haut) 0%, var(--rubis) 50%, var(--rubis-fonce) 100%);
+    box-shadow: inset 0 1px 0 var(--reflet-bouton), inset 0 -2px 0 var(--creux-bouton), 0 0 0 2px var(--rubis-fonce), 0 0 0 4px var(--halo), 0 3px 8px var(--ombre); }
+  .bouton:hover { background: var(--repere); }
+  a:focus-visible { outline: 2px solid var(--coquille); outline-offset: 4px; }
+</style>
+</head>
+<body>
+<div class="viseur" aria-hidden="true"></div>
+<main>
+  <a class="logo" href="/"><img src="/logo-recallstudiotv-2-lignes-sombre.svg" alt="RECALLSTUDIOTV, accueil" width="2015" height="268"></a>
+  <p class="code" aria-label="Erreur 404"><span aria-hidden="true">4</span><svg viewBox="0 0 100 100" aria-hidden="true"><circle class="anneau" cx="50" cy="50" r="42" stroke-width="15"/><circle class="rec" cx="50" cy="50" r="19"/></svg><span aria-hidden="true">4</span></p>
+  <h1>Page introuvable</h1>
+  <p class="texte">Pas de signal : cette page n’existe pas ou a changé d’adresse.</p>
+  <a class="bouton" href="/">Retour à l’accueil</a>
+</main>
+</body>
+</html>
