@@ -36,7 +36,9 @@
       linear-gradient(var(--repere), var(--repere)) 0 100% / var(--coin) 2px no-repeat, linear-gradient(var(--repere), var(--repere)) 0 100% / 2px var(--coin) no-repeat,
       linear-gradient(var(--repere), var(--repere)) 100% 100% / var(--coin) 2px no-repeat, linear-gradient(var(--repere), var(--repere)) 100% 100% / 2px var(--coin) no-repeat; }
   main { display: grid; justify-items: center; padding: 64px 28px; text-align: center; }
-  .logo img { width: min(82vw, 420px); height: auto; display: block; }   /* logo 2 lignes (fondateur : « utilise bloc logo 2 lignes ») */
+  .logo img { width: min(82vw, 420px); height: auto; display: block; }
+  /* moins d animations demandé par l ordinateur : le logo fixe (le réglage n atteint pas l intérieur du dessin animé, mesuré le 23/12) */
+  picture { display: contents; }   /* logo 2 lignes (fondateur : « utilise bloc logo 2 lignes ») */
   /* 404 : le 0 est le O de la marque (anneau à l épaisseur du chiffre, point REC rouge) */
   .code { display: flex; align-items: center; gap: .06em; margin: clamp(30px, 5vw, 48px) 0 0; font-size: clamp(96px, 17vw, 176px); font-weight: 483; line-height: 1; letter-spacing: 0; }
   /* graisse 483 : le fût du 4 a l épaisseur de l anneau du O (15 % de sa hauteur), mesuré sur la police (fondateur : « épaisseur des 4 comme le O ») */
@@ -60,7 +62,7 @@
 <body>
 <div class="viseur" aria-hidden="true"></div>
 <main>
-  <a class="logo" href="/"><img src="/logo-recallstudiotv-2-lignes-sombre-rec.svg" alt="RECALLSTUDIOTV, accueil" width="2015" height="268"></a>
+  <a class="logo" href="/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/logo-recallstudiotv-2-lignes-sombre.svg"><img src="/logo-recallstudiotv-2-lignes-sombre-rec.svg" alt="RECALLSTUDIOTV, accueil" width="2015" height="268"></picture></a>
   <p class="code" aria-label="Erreur 404"><span aria-hidden="true">4</span><svg viewBox="0 0 100 100" aria-hidden="true"><circle class="anneau" cx="50" cy="50" r="42" stroke-width="15"/><circle class="rec" cx="50" cy="50" r="19"/></svg><span aria-hidden="true">4</span></p>
   <h1>Page introuvable</h1>
   <p class="texte">Pas de signal : cette page n’existe pas ou a changé d’adresse.</p>

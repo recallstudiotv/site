@@ -36,7 +36,9 @@
       linear-gradient(var(--repere), var(--repere)) 100% 100% / var(--coin) 2px no-repeat, linear-gradient(var(--repere), var(--repere)) 100% 100% / 2px var(--coin) no-repeat; }
   main { display: grid; justify-items: center; padding: 64px 28px; text-align: center; }
   h1 { margin: 0; }
-  main img { width: min(86vw, 760px); height: auto; display: block; }   /* logo 2 lignes, comme la 404 (fondateur : « oui, aussi ») */
+  main img { width: min(86vw, 760px); height: auto; display: block; }
+  /* moins d animations demandé par l ordinateur : le logo fixe (le réglage n atteint pas l intérieur du dessin animé, mesuré le 23/12) */
+  picture { display: contents; }   /* logo 2 lignes, comme la 404 (fondateur : « oui, aussi ») */
   /* l interlettrage ajoute un blanc après la dernière lettre : on le rend à gauche pour que le mot reste centré */
   .a-venir { margin: clamp(28px, 4.5vw, 44px) 0 0; padding-left: .42em; font-size: clamp(14px, 1.5vw, 17px); font-weight: 600; letter-spacing: .42em; text-transform: uppercase; color: var(--doux); }
   footer { position: fixed; left: 0; right: 0; bottom: calc(var(--cadre) + 12px); text-align: center; font-size: 12px; letter-spacing: .04em; color: var(--doux); }
@@ -46,7 +48,7 @@
 <body>
 <div class="viseur" aria-hidden="true"></div>
 <main>
-  <h1><img src="/logo-recallstudiotv-2-lignes-sombre-rec.svg" alt="RECALLSTUDIOTV, motion graphics poker" width="2015" height="268"></h1>
+  <h1><picture><source media="(prefers-reduced-motion: reduce)" srcset="/logo-recallstudiotv-2-lignes-sombre.svg"><img src="/logo-recallstudiotv-2-lignes-sombre-rec.svg" alt="RECALLSTUDIOTV, motion graphics poker" width="2015" height="268"></picture></h1>
   <p class="a-venir">Coming soon</p><!-- 23/12, fondateur : « COMING SOON > REMPLACE > SITE A VENIR » -->
 </main>
 <footer><p>© 2027 Recall Studio TV · Tous droits réservés</p></footer>
