@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Page introuvable · RECALLSTUDIOTV</title>
+<title>Page introuvable · Mixeshare</title>
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#2B3035">
-<link rel="icon" href="/favicon-recallstudiotv.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="preload" href="/Saira-Droite-latin.woff2" as="font" type="font/woff2" crossorigin>
 <!-- 23/12, fondateur : « prépare également celle 404 ». Page servie pour toute adresse qui n existe pas (GitHub Pages et Cloudflare Pages lisent 404.html
      à la racine) : liens et fichiers en adresses depuis la racine (/…), pour qu elle s affiche aussi sous /une/adresse/profonde.
-     Même habillage que la page d attente. Le 0 de 404 est le O de la marque : anneau et point REC au rubis du logo. -->
+     Même habillage que la page d attente. Le 0 de 404 est le logo (disque rubis, signe clair), à la hauteur des chiffres. -->
 <style>
   @font-face { font-family: Saira; src: url("/Saira-Droite-latin.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
   :root {
@@ -38,13 +38,9 @@
   main { display: grid; justify-items: center; padding: 64px 28px; text-align: center; }
   .logo img { width: min(82vw, 420px); height: auto; display: block; }
   /* moins d animations demandé par l ordinateur : le logo fixe (le réglage n atteint pas l intérieur du dessin animé, mesuré le 23/12) */
-  picture { display: contents; }   /* logo 2 lignes (fondateur : « utilise bloc logo 2 lignes ») */
-  /* 404 : le 0 est le O de la marque (anneau à l épaisseur du chiffre, point REC rouge) */
+  picture { display: contents; }
   .code { display: flex; align-items: center; gap: .06em; margin: clamp(30px, 5vw, 48px) 0 0; font-size: clamp(96px, 17vw, 176px); font-weight: 483; line-height: 1; letter-spacing: 0; }
-  /* graisse 483 : le fût du 4 a l épaisseur de l anneau du O (15 % de sa hauteur), mesuré sur la police (fondateur : « épaisseur des 4 comme le O ») */
   .code svg { height: .73em; width: auto; display: block; }
-  .code .anneau { fill: none; stroke: var(--encre); }
-  .code .rec { fill: var(--rubis); }   /* le rubis du point REC du logo (#C8102E) */
   h1 { margin: clamp(18px, 3vw, 28px) 0 0; padding-left: .2em; font-size: clamp(18px, 2vw, 22px); font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
   .texte { margin: 10px 0 0; max-width: 38ch; text-wrap: balance; color: var(--doux); }
   .bouton { display: inline-flex; align-items: center; justify-content: center; height: 46px; margin-top: 30px; padding: 0 22px; border-radius: 4px;
@@ -53,17 +49,13 @@
     box-shadow: inset 0 1px 0 var(--reflet-bouton), inset 0 -2px 0 var(--creux-bouton), 0 0 0 2px var(--rubis-fonce), 0 0 0 4px var(--halo), 0 3px 8px var(--ombre); }
   .bouton:hover { background: var(--repere); }
   a:focus-visible { outline: 2px solid var(--coquille); outline-offset: 4px; }
-  /* 23/12, fondateur : « le rond REC pulse comme lors d un enregistrement » : le point du 0, comme celui du logo */
-  @keyframes rec { 0%, 100% { opacity: 1; } 50% { opacity: .2; } }
-  .rec { animation: rec 1.2s ease-in-out infinite; }
-  @media (prefers-reduced-motion: reduce) { .rec { animation: none; } }
 </style>
 </head>
 <body>
 <div class="viseur" aria-hidden="true"></div>
 <main>
-  <a class="logo" href="/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/logo-recallstudiotv-2-lignes-sombre.svg"><img src="/logo-recallstudiotv-2-lignes-sombre-rec.svg" alt="RECALLSTUDIOTV, accueil" width="2015" height="268"></picture></a>
-  <p class="code" aria-label="Erreur 404"><span aria-hidden="true">4</span><svg viewBox="0 0 100 100" aria-hidden="true"><circle class="anneau" cx="50" cy="50" r="42" stroke-width="15"/><circle class="rec" cx="50" cy="50" r="19"/></svg><span aria-hidden="true">4</span></p>
+  <a class="logo" href="/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/logo-mixeshare.svg"><img src="/logo-mixeshare-rec.svg" alt="Mixeshare, accueil" width="3028" height="780"></picture></a>
+  <p class="code" aria-label="Erreur 404"><span aria-hidden="true">4</span><svg viewBox="-250 -250 500 500" aria-hidden="true"><path fill="#C8102E" d="M-250 0A250 250 0 1 0 250 0A250 250 0 1 0 -250 0Z"/><path fill="#DEDEDE" d="M-175 150L-175 -150L-100 -150A75 75 0 0 1 -25 -75L-25 150L-75 150L-75 -75A25 25 0 0 0 -100 -100L-125 -100L-125 150ZM0 -75L0 -75A75 75 0 0 1 75 0L75 150L25 150L25 0A25 25 0 0 0 0 -25L0 -25ZM0 -150A150 150 0 0 1 150 0L100 0A100 100 0 0 0 0 -100ZM0 -225A225 225 0 0 1 225 0L175 0A175 175 0 0 0 0 -175Z"/></svg><span aria-hidden="true">4</span></p>
   <h1>Page introuvable</h1>
   <p class="texte">Pas de signal : cette page n’existe pas ou a changé d’adresse.</p>
   <a class="bouton" href="/">Retour à l’accueil</a>
